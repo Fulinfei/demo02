@@ -1,0 +1,25 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/Login/Login",
+    "pages/Login/OrderLoginPage/LoginHuaweiPage",
+    "pages/Login/OrderLoginPage/LoginPayPage",
+    "pages/Login/OrderLoginPage/LoginPhonePage",
+    "pages/Login/OrderLoginPage/LoginQQPage",
+    "pages/Login/OrderLoginPage/LoginWeChatPage",
+    "pages/Login/OrderLoginPage/LoginWeiboPage",
+    "pages/Login/UserAgreementPage",
+    "pages/GuidePage",
+    "pages/Login/OrderLoginPage/ModifyPage",
+    "pages/Login/OrderLoginPage/RegistPage",
+    "pages/Home/tabs_hotel",
+    "pages/Scenic/Scenic",
+    "pages/Home/tabs_scenic",
+    "pages/Scenic/ScenicInfo",
+    "pages/testPage",
+    "pages/Comments/addcomments",
+    "pages/Home/tabs_notice",
+    "pages/Home/tabs_LostFound",
+    "pages/Hotel/Hotel_List"
+  ]
+}
